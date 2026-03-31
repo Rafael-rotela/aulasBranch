@@ -1,6 +1,7 @@
 h1 {
     color: blue;
-    font-size: larger;
-    display: flex;
-    position: absolute;
+}
+
+footer{
+    background-color: aqua;
 }
